@@ -18,7 +18,7 @@ from censys.search.v2.api import CensysSearchAPIv2
 
 
 def cli_view(args: argparse.Namespace):
-    """Search subcommand.
+    """View subcommand.
 
     Args:
         args (Namespace): Argparse Namespace.
